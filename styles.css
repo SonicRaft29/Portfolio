@@ -565,6 +565,10 @@ h3,
   border-bottom: 1px solid var(--glass-border);
 }
 
+.card__img-container--benevolt {
+  background: #f7f7f7;
+}
+
 .card img,
 .card__placeholder {
   width: 100%;
@@ -1105,4 +1109,9 @@ h3,
   background: var(--game-accent, #00d4ff);
   color: #090a0f;
   transform: translateX(3px);
+}
+
+.benevolt-logo {
+  object-fit: contain !important;
+  padding: 1.25rem 2.5rem;
 }

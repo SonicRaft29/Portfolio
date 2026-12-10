@@ -48,12 +48,14 @@ Site web dynamique développé avec Laravel et PostgreSQL.
 
 ### Benevolt
 
-Plateforme web de gestion des bénévoles, des missions et des inscriptions.
+Application web collaborative permettant d'organiser des événements, de gérer les missions et de faciliter l'inscription des bénévoles.
 
 - Développement avec PHP Laravel
 - Gestion des données avec PostgreSQL
+- Gestion des inscriptions et des missions
 - Projet académique réalisé en groupe
-- Accès au dépôt restreint
+
+🔗 [Voir le dépôt GitHub](https://github.com/SonicRaft29/Benevolt-Project-Laravel)
 
 ### Application de gestion de stocks
 
