@@ -46,6 +46,15 @@ Site web dynamique développé avec Laravel et PostgreSQL.
 - Projet académique réalisé en groupe
 - Accès au dépôt restreint
 
+### Benevolt
+
+Plateforme web de gestion des bénévoles, des missions et des inscriptions.
+
+- Développement avec PHP Laravel
+- Gestion des données avec PostgreSQL
+- Projet académique réalisé en groupe
+- Accès au dépôt restreint
+
 ### Application de gestion de stocks
 
 Application CRUD en C# avec une base de données SQL.
