@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hobbies — Tiago Rafael Belchior Dias</title>
+  <meta name="theme-color" content="#090a0f" />
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,5 95,50 50,95 5,50' fill='%2300d4ff' /%3E%3Ccircle cx='50' cy='50' r='18' fill='%23090a0f' /%3E%3Ccircle cx='50' cy='50' r='8' fill='%23ffffff' opacity='0.8'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <script src="scripts.js" defer></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Background effects -->
+  <div class="space-grid" aria-hidden="true"></div>
+  <div id="stars" class="stars" aria-hidden="true"></div>
+
+  <!-- Navigation simplifiée -->
+  <nav class="nav" role="navigation">
+    <div class="container nav__container">
+      <div class="nav__brand">T.B.D <span class="accent-dot"></span></div>
+
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" class="nav__toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+
+      <div id="nav-links" class="nav__links">
+        <a href="index.html" class="nav-item" data-i18n="nav-back">Retour au QG</a>
+        <div id="controls-container" class="nav__controls"></div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" role="main" style="padding-top: 120px; min-height: 85vh;">
+    <section id="hobbies" class="section destiny-panel">
+      <h1 class="section__title reveal" data-i18n="hobbies-page-title">/ HOBBIES & INTÉRÊTS</h1>
+
+      <!-- Sous-section Gaming -->
+      <h2 class="subsection__title reveal" data-i18n="hobbies-gaming-title">// ROTATION GAMING ACTUELLE</h2>
+      <div class="grid">
+        <!-- Destiny 2 -->
+        <article class="card reveal box-sci-fi game-card game--destiny">
+          <div class="card__body">
+            <div class="game-card__header">
+              <h3 class="card__title">Destiny 2</h3>
+              <span class="game-status" data-i18n="game-destiny-status">Jeu Principal</span>
+            </div>
+            <p class="card__desc" data-i18n="game-destiny-desc">
+              L'univers qui a directement inspiré le design HUD de ce portfolio. J'apprécie particulièrement
+              l'optimisation de builds, la coordination en raids et la maîtrise des mécaniques endgame.
+            </p>
+            <div class="game-specs">
+              <div class="game-spec">
+                <span class="game-spec__label" data-i18n="game-destiny-spec1-label">ACTIVITÉS //</span>
+                <span class="game-spec__value" data-i18n="game-destiny-spec1-val">Raids, Donjons & PvE</span>
+              </div>
+              <div class="game-spec">
+                <span class="game-spec__label" data-i18n="game-destiny-spec2-label">FOCUS //</span>
+                <span class="game-spec__value" data-i18n="game-destiny-spec2-val">Buildcrafting & Synergies</span>
+              </div>
+            </div>
+            <div class="game-tags">
+              <span class="game-tag" data-i18n="game-destiny-tag-1">FPS Sci-Fi</span>
+              <span class="game-tag" data-i18n="game-destiny-tag-2">Coop Endgame</span>
+              <span class="game-tag">Lore</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Minecraft -->
+        <article class="card reveal box-sci-fi game-card game--minecraft">
+          <div class="card__body">
+            <div class="game-card__header">
+              <h3 class="card__title">Minecraft</h3>
+              <span class="game-status" data-i18n="game-minecraft-status">Actif</span>
+            </div>
+            <p class="card__desc" data-i18n="game-minecraft-desc">
+              Un laboratoire créatif et logique sans limite. Entre architecture, survie en multijoueur et automatisation
+              via la Redstone, c'est un vrai prolongement de mon goût pour la conception de systèmes.
+            </p>
+            <div class="game-specs">
+              <div class="game-spec">
+                <span class="game-spec__label" data-i18n="game-mc-spec1-label">STYLE //</span>
+                <span class="game-spec__value" data-i18n="game-mc-spec1-val">Survie & Multijoueur</span>
+              </div>
+              <div class="game-spec">
+                <span class="game-spec__label" data-i18n="game-mc-spec2-label">SPÉCIALITÉ //</span>
+                <span class="game-spec__value" data-i18n="game-mc-spec2-val">Bases & Automatisation</span>
+              </div>
+            </div>
+            <div class="game-tags">
+              <span class="game-tag">Sandbox</span>
+              <span class="game-tag">Redstone</span>
+              <span class="game-tag" data-i18n="game-minecraft-tag-3">Architecture</span>
+              <a href="https://fr.namemc.com/profile/SonicRaft29" target="_blank" rel="noopener noreferrer"
+                class="game-link">
+                <span data-i18n="game-mc-link">Profil NameMC</span> ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Roblox - Fisch -->
+        <article class="card reveal box-sci-fi game-card game--fisch">
+          <div class="card__body">
+            <div class="game-card__header">
+              <h3 class="card__title">Roblox — Fisch</h3>
+              <span class="game-status" data-i18n="game-fisch-status">Détente</span>
+            </div>
+            <p class="card__desc" data-i18n="game-fisch-desc">
+              Exploration maritime, collection d'espèces rares et progression de l'équipement. Le jeu parfait pour
+              décompresser tout en chassant le meilleur loot.
+            </p>
+            <div class="game-tags">
+              <span class="game-tag">Roblox</span>
+              <span class="game-tag" data-i18n="game-fisch-tag-2">Exploration</span>
+              <span class="game-tag" data-i18n="game-fisch-tag-3">Collection</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sous-section Autres Intérêts -->
+      <h2 class="subsection__title reveal" data-i18n="hobbies-other-title">// AUTRES CENTRES D'INTÉRÊT</h2>
+      <div class="grid">
+        <!-- Hobby 2 -->
+        <article class="card reveal box-sci-fi">
+          <div class="card__body">
+            <h3 class="card__title" data-i18n="hobby-2-title">Veille Technologique</h3>
+            <p class="card__desc" data-i18n="hobby-2-desc">
+              Exploration continue des nouvelles technologies web,
+              de l'intelligence artificielle et des architectures logicielles.
+            </p>
+          </div>
+        </article>
+
+        <!-- Hobby 3 -->
+        <article class="card reveal box-sci-fi">
+          <div class="card__body">
+            <h3 class="card__title" data-i18n="hobby-3-title">Sport & Plein air</h3>
+            <p class="card__desc" data-i18n="hobby-3-desc">
+              Pratique régulière pour maintenir un bon équilibre entre la vie numérique et la santé physique.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <p>SYS.CORE // V.2.26 © <span id="year"></span> <span data-i18n="footer-copyright">TIAGO RAFAEL BELCHIOR DIAS.
+          TOUS DROITS RÉSERVÉS.</span></p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

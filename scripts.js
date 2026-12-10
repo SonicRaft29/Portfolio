@@ -5,6 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'fr': {
             'nav-projects': 'PROJETS',
             'nav-about': 'À PROPOS',
+            'nav-hobbies': 'HOBBIES',
+            'nav-back': 'RETOUR AU QG',
             'nav-formations': 'PARCOURS',
             'nav-skills': 'ARSENAL',
             'nav-contact': 'CONTACT',
@@ -24,6 +26,32 @@ document.addEventListener('DOMContentLoaded', () => {
             'about-list-formation': 'FORMATION //',
             'about-list-specialties': 'SPÉCIALITÉS //',
             'about-list-languages': 'LANGUES //',
+            'hobbies-page-title': '/ HOBBIES & INTÉRÊTS',
+            'hobbies-gaming-title': '// ROTATION GAMING ACTUELLE',
+            'hobbies-other-title': '// AUTRES CENTRES D\'INTÉRÊT',
+            'game-destiny-status': 'Jeu Principal',
+            'game-destiny-desc': 'L\'univers qui a directement inspiré le design HUD de ce portfolio. J\'apprécie particulièrement l\'optimisation de builds, la coordination en raids et la maîtrise des mécaniques endgame.',
+            'game-destiny-spec1-label': 'ACTIVITÉS //',
+            'game-destiny-spec1-val': 'Raids, Donjons & PvE',
+            'game-destiny-spec2-label': 'FOCUS //',
+            'game-destiny-spec2-val': 'Buildcrafting & Synergies',
+            'game-destiny-tag-1': 'FPS Sci-Fi',
+            'game-destiny-tag-2': 'Coop Endgame',
+            'game-minecraft-status': 'Actif',
+            'game-minecraft-desc': 'Un laboratoire créatif et logique sans limite. Entre architecture, survie en multijoueur et automatisation via la Redstone, c\'est un vrai prolongement de mon goût pour la conception de systèmes.',
+            'game-mc-spec1-label': 'STYLE //',
+            'game-mc-spec1-val': 'Survie & Multijoueur',
+            'game-mc-spec2-label': 'SPÉCIALITÉ //',
+            'game-mc-spec2-val': 'Bases & Automatisation',
+            'game-minecraft-tag-3': 'Architecture',
+            'game-fisch-status': 'Détente',
+            'game-fisch-desc': 'Exploration maritime, collection d\'espèces rares et progression de l\'équipement. Le jeu parfait pour décompresser tout en chassant le meilleur loot.',
+            'game-fisch-tag-2': 'Exploration',
+            'game-fisch-tag-3': 'Collection',
+            'hobby-2-title': 'Veille Technologique',
+            'hobby-2-desc': 'Exploration continue des nouvelles technologies web, de l\'intelligence artificielle et des architectures logicielles.',
+            'hobby-3-title': 'Sport & Plein air',
+            'hobby-3-desc': 'Pratique régulière pour maintenir un bon équilibre entre la vie numérique et la santé physique.',
             'timeline-formation-title': 'FORMATION_',
             'timeline-degree-but': 'BUT Informatique',
             'timeline-desc-but': 'Spécialisation en réalisation d\'applications : conception, développement, tests et déploiement.',
@@ -48,6 +76,8 @@ document.addEventListener('DOMContentLoaded', () => {
         'en': {
             'nav-projects': 'PROJECTS',
             'nav-about': 'ABOUT',
+            'nav-hobbies': 'HOBBIES',
+            'nav-back': 'BACK TO HQ',
             'nav-formations': 'JOURNEY',
             'nav-skills': 'ARSENAL',
             'nav-contact': 'CONTACT',
@@ -67,6 +97,32 @@ document.addEventListener('DOMContentLoaded', () => {
             'about-list-formation': 'EDUCATION //',
             'about-list-specialties': 'SPECIALTIES //',
             'about-list-languages': 'LANGUAGES //',
+            'hobbies-page-title': '/ HOBBIES & INTERESTS',
+            'hobbies-gaming-title': '// CURRENT GAMING ROTATION',
+            'hobbies-other-title': '// OTHER INTERESTS',
+            'game-destiny-status': 'Main Game',
+            'game-destiny-desc': 'The universe that directly inspired this portfolio\'s HUD design. I especially enjoy build optimization, raid coordination, and mastering endgame mechanics.',
+            'game-destiny-spec1-label': 'ACTIVITIES //',
+            'game-destiny-spec1-val': 'Raids, Dungeons & PvE',
+            'game-destiny-spec2-label': 'FOCUS //',
+            'game-destiny-spec2-val': 'Buildcrafting & Synergies',
+            'game-destiny-tag-1': 'Sci-Fi FPS',
+            'game-destiny-tag-2': 'Endgame Co-op',
+            'game-minecraft-status': 'Active',
+            'game-minecraft-desc': 'A limitless creative and logical sandbox. Between architecture, multiplayer survival, and Redstone automation, it\'s a natural extension of my interest in system design.',
+            'game-mc-spec1-label': 'STYLE //',
+            'game-mc-spec1-val': 'Survival & Multiplayer',
+            'game-mc-spec2-label': 'SPECIALTY //',
+            'game-mc-spec2-val': 'Bases & Automation',
+            'game-minecraft-tag-3': 'Architecture',
+            'game-fisch-status': 'Chill',
+            'game-fisch-desc': 'Maritime exploration, rare species collection, and gear progression. The perfect game to unwind while hunting for the best loot.',
+            'game-fisch-tag-2': 'Exploration',
+            'game-fisch-tag-3': 'Collection',
+            'hobby-2-title': 'Tech Watch',
+            'hobby-2-desc': 'Continuous exploration of new web technologies, artificial intelligence, and software architectures.',
+            'hobby-3-title': 'Sports & Outdoors',
+            'hobby-3-desc': 'Regular practice to maintain a healthy balance between digital life and physical well-being.',
             'timeline-formation-title': 'EDUCATION_',
             'timeline-degree-but': 'Bachelor in Computer Science (BUT)',
             'timeline-desc-but': 'Specialization in application development: design, development, testing, and deployment.',
@@ -102,6 +158,13 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
         document.documentElement.setAttribute('lang', lang);
+
+        const cvLink = document.querySelector('.btn-cv');
+        if (cvLink) {
+            cvLink.href = lang === 'en' 
+                ? 'source/CV_Tiago_Rafael_Belchior_Dias_VA.pdf' 
+                : 'source/CV_Tiago_Rafael_Belchior_Dias_VF.pdf';
+        }
     }
 
     // 2. Boutons Toggles : Sécurisation de l'affichage SVG
